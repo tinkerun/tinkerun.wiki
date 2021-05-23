@@ -120,3 +120,32 @@ $field_introduce['value']
 ```
 
 <img width="600" src="https://user-images.githubusercontent.com/1612364/119247528-d4996300-bbbc-11eb-959c-4b98c2856fe9.png" alt="textarea"/>
+
+### others
+
+`text` field is created by default, something like `<input>` tag, it means the following three usage methods are the same
+```php
+$field_word = 'Magic';
+
+
+$field_word = [
+    'value' => 'Magic',
+];
+
+
+$field_word = [
+    'value' => 'Magic',
+    'type' => 'text',
+];
+```
+and if you set the `type` as `number`, Tinkerun will create a field like `<input type="number">` tag,
+`email` for `<input type="email">` tag
+
+## Attributes
+| Property | Description | Type | Default | Required|
+|----------|-------------|------|---------|---------|
+| value | The value you want to modify through the form| string/int/float/bool || required|
+| label | field label | string |||
+| description | field description| string|||
+| type |field type|string|text||
+| options |if the type is `select`,|array|||
