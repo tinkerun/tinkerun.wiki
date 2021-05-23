@@ -147,5 +147,5 @@ and if you set the `type` as `number`, Tinkerun will create a field like `<input
 | value | The value you want to modify through the form| string/int/float/bool || required|
 | label | field label | string |||
 | description | field description| string|||
-| type |field type|string|text||
-| options |if the type is `select`,|array|||
+| type |field type|`text`/`select`/`checkbox`/`switch`/`textarea`/`number`/`email`|text||
+| options |if the type is `select`, see section [select](#select)|array|||
