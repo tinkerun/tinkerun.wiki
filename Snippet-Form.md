@@ -141,11 +141,14 @@ $field_word = [
 and if you set the `type` as `number`, Tinkerun will create a field like `<input type="number">` tag,
 `email` for `<input type="email">` tag
 
-## Attributes
+## Properties
+
+Properties supported by the `Snippet Form`
+
 | Property | Description | Type | Default | Required|
 |----------|-------------|------|---------|---------|
 | value | The value you want to modify through the form| string/int/float/bool || required|
 | label | field label | string |||
 | description | field description| string|||
 | type |field type|`text`/`select`/`checkbox`/`switch`/`textarea`/`number`/`email`|text||
-| options |if the type is `select`, see section [select](#select)|array|||
+| options |if the type is `select`, for more detail see section [select](#select)|array||required if `type` is `select`|
