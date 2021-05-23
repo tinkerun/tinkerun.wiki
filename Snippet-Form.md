@@ -2,6 +2,14 @@
 
 Snippet Form is a feature that can convert the code snippets into forms
 
+## Why
+
+For example, in the case where a customer needs to reset his password, after a period of time, another customer needs me to manually reset his password. 
+
+Then I will open Tinkerun to modify some parameters in the code editor for resetting the password. 
+
+So I was thinking if I could have a Form to reset the password, it would be great.
+
 ## How
 
 Use a specific variable name prefix to define variables, Tinkerun will recognize these variables and convert them into forms,
