@@ -141,7 +141,7 @@ $field_word = [
 and if you set the `type` as `number`, Tinkerun will create a field like `<input type="number">` tag,
 `email` for `<input type="email">` tag
 
-## Properties
+## API
 
 Properties supported by the `Snippet Form`
 
@@ -152,3 +152,13 @@ Properties supported by the `Snippet Form`
 | description | field description| string|||
 | type |field type|`text` \| `select` \| `checkbox` \| `switch` \| `textarea` \| `number` \| `email`|text||
 | options |if the type is `select`, for more detail see section [select](#select)|array||required if `type` is `select`|
+
+## Custom Prefix
+
+The default prefix for Snippet Form is `field_`, you can custom it by open the `Preferences` window
+
+<img width="400" src="https://user-images.githubusercontent.com/1612364/119248059-1fb57500-bbc1-11eb-8aa3-8b52370ff45f.png" alt="Custom Prefix"/>
+
+Enjoy!
+
+ 
